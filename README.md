@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the work by **Stardustclub** (GitHub: [ssghost](https://github.com/ssghost)), from [ssghost/macvdmtool](https://github.com/ssghost/macvdmtool). That project is a fork of [stacksmashing/macvdmtool](https://github.com/stacksmashing/macvdmtool), which originates from [AsahiLinux/macvdmtool](https://github.com/AsahiLinux/macvdmtool). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original license (Apache-2.0) is kept unchanged.
+
 # Apple Silicon to Apple Silicon VDM tool
 
 In progress version with basic support for iPhone 15 & support for listing actions.
